@@ -1,0 +1,190 @@
+/* ======== ESTILOS GENERALES ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    line-height: 1.6;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ======== MODO OSCURO ======== */
+body.dark-mode {
+    background: #121212;
+    color: #f5f5f5;
+}
+
+/* ======== BOTÓN MODO OSCURO ======== */
+#modoOscuroBtn {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+/* ======== HERO ======== */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #0077ff, #00d4ff);
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+}
+
+.hero-content p {
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.7rem 1.5rem;
+    background: white;
+    color: #0077ff;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background: #e0e0e0;
+    transform: scale(1.05);
+}
+
+/* ======== CONTENEDOR GENERAL ======== */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+/* ======== SECCIÓN SOBRE MÍ ======== */
+.sobre-mi h2,
+.proyectos h2,
+.contacto h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+.sobre-mi p {
+    margin-bottom: 1rem;
+}
+
+/* ======== TARJETAS DE PROYECTOS ======== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+body.dark-mode .card {
+    background: #1e1e1e;
+    color: white;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card-img {
+    width: 60px;
+    margin-bottom: 1rem;
+}
+
+/* ======== CONTACTO ======== */
+.contacto-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.contacto-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: white;
+    padding: 0.8rem 1.2rem;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+body.dark-mode .contacto-item {
+    background: #1e1e1e;
+}
+
+.contacto-item:hover {
+    transform: scale(1.03);
+}
+
+.contacto-item img {
+    width: 35px;
+    height: 35px;
+}
+
+.contacto-item a {
+    color: #0077ff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+body.dark-mode .contacto-item a {
+    color: #00d4ff;
+}
+
+/* ======== FOOTER ======== */
+footer {
+    text-align: center;
+    padding: 1.5rem 0;
+    background: #0077ff;
+    color: white;
+}
+
+body.dark-mode footer {
+    background: #00d4ff;
+    color: #121212;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+    .btn {
+        font-size: 0.9rem;
+    }
+    .contacto-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}
